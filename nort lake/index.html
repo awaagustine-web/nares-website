@@ -1,0 +1,730 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nares Finance | Home</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f7fb;
+    color: #333;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* HEADER */
+
+.header {
+    background: #00ff;
+    min-height: 110px;
+    padding: 12px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.12);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    flex: 0 1 auto;
+    min-width: 0;
+}
+
+.logo .brand-symbol {
+    width: 150px;
+    height: 100px;
+    object-fit: contain;
+    flex: 0 0 auto;
+}
+
+.logo .brand-name {
+    display: block;
+    width: 500px;
+    max-width: 70%;
+    height: 100;
+    object-fit: contain;
+}
+
+.logo p {
+    color: #ffffff;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-top: 2px;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    flex: 0 0 auto;
+}
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 22px;
+}
+
+.navbar a {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: #dce6ff;
+    text-decoration: underline;
+    text-underline-offset: 7px;
+}
+
+/* HERO SECTION */
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 75px 6%;
+    gap: 40px;
+    background: #ADD8EF;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h4 {
+    color: #0b3d91;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero-content h1 {
+    color: #092c66;
+    font-size: 45px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    color: #555;
+    font-size: 16px;
+    max-width: 550px;
+    margin-bottom: 30px;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* BUTTONS */
+
+.btn-primary {
+    background: #0b3d91;
+    color: white;
+    padding: 13px 22px;
+    border-radius: 5px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: #06265d;
+}
+
+.btn-secondary {
+    border: 2px solid #0b3d91;
+    color: #0b3d91;
+    padding: 11px 22px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+.btn-secondary:hover {
+    background: #0b3d91;
+    color: white;
+}
+
+/* SECTION HEADINGS */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    color: #0b3d91;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.section-heading p {
+    color: #666;
+}
+
+/* ABOUT SECTION */
+
+.about-intro {
+    padding: 75px 6%;
+    background: white;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h3 {
+    color: #092c66;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.read-more {
+    display: inline-block;
+    color: #0b3d91;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* SERVICES */
+
+.services {
+    padding: 75px 6%;
+    background: #f5f7fb;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.service-icon {
+    background: #0b3d91;
+    color: white;
+    width: 55px;
+    height: 55px;
+    line-height: 55px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+.service-card h3 {
+    color: #0b3d91;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: #666;
+    font-size: 14px;
+}
+
+.services-button {
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* WHY CHOOSE US */
+
+.why-us {
+    padding: 75px 6%;
+    background: white;
+}
+
+.why-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.why-card {
+    background: #f0f4fa;
+    padding: 30px;
+    border-left: 4px solid #0b3d91;
+    border-radius: 6px;
+}
+
+.why-card h3 {
+    color: #0b3d91;
+    margin-bottom: 12px;
+}
+
+/* CALL TO ACTION */
+
+.call-to-action {
+    background: #0b3d91;
+    color: white;
+    text-align: center;
+    padding: 65px 6%;
+}
+
+.call-to-action h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.call-to-action p {
+    margin-bottom: 25px;
+}
+
+.btn-white {
+    display: inline-block;
+    background: white;
+    color: #0b3d91;
+    padding: 13px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #071d40;
+    color: white;
+    padding: 50px 6% 15px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    margin-bottom: 35px;
+}
+
+.footer h2,
+.footer h3 {
+    margin-bottom: 15px;
+}
+
+.footer p {
+    color: #cbd5e1;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-links a {
+    color: #cbd5e1;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid #334155;
+    padding-top: 20px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .header {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .logo {
+        justify-content: center;
+    }
+
+    .logo .brand-name {
+        width: 220px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .about-content {
+        flex-direction: column;
+    }
+
+    .service-container,
+    .why-container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .navbar ul {
+        gap: 12px;
+    }
+
+    .navbar a {
+        font-size: 12px;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .service-container,
+    .why-container,
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-image img {
+        height: 250px;
+    }
+}
+</style>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="header">
+
+    <div class="logo">
+        <img class="brand-symbol"
+             src="logo.png"
+             alt="Nares Finance symbol">
+
+        <div class="brand-text">
+            <img class="brand-name"
+                 src="hearder.png"
+                 alt="Nares Finance" width="700", height="90">
+
+       
+        </div>
+    </div>
+
+    <!-- NAVIGATION -->
+
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="loan-application.html">Loan Application</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+</header>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h4>WELCOME TO NARES FINANCE</h4>
+
+        <h1>Your Financial Goals,<br>
+            Our Commitment.</h1>
+
+        <p>
+            At Nares Finance, we are committed to providing
+            professional financial services and supporting
+            individuals and businesses in achieving their
+            financial goals.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="services.html" class="btn-primary">
+                Explore Our Services
+            </a>
+
+            <a href="contact.html" class="btn-secondary">
+                Contact Us
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+        <img src="img.png"
+             alt="Nares Finance professional business environment">
+    </div>
+
+</section>
+
+<!-- ABOUT INTRODUCTION -->
+
+<section class="about-intro">
+
+    <div class="section-heading">
+        <h2>Welcome to Nares Finance</h2>
+
+        <p>
+            Building financial opportunities through
+            professional and responsible services.
+        </p>
+    </div>
+
+    <div class="about-content">
+
+        <div class="about-text">
+
+            <h3>Your Trusted Financial Partner</h3>
+
+            <p>
+                Nares Finance is committed to serving its
+                customers through professional financial
+                services and customer-focused solutions.
+            </p>
+
+            <p>
+                Our goal is to make financial services
+                accessible while maintaining professionalism,
+                transparency and responsible business practices.
+            </p>
+
+            <a href="about.html" class="read-more">
+                Learn More About Us →
+            </a>
+
+        </div>
+
+        <div class="about-image">
+            <img src="images/banner.jpg"
+                 alt="Business consultation">
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SERVICES SECTION -->
+
+<section class="services">
+
+    <div class="section-heading">
+        <h2>Our Services</h2>
+        <p>Explore the financial services offered by Nares Finance.</p>
+    </div>
+
+    <div class="service-container">
+
+        <div class="service-card">
+            <div class="service-icon">01</div>
+            <h3>Personal Finance</h3>
+            <p>
+                Financial solutions designed around
+                individual customer needs.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">02</div>
+            <h3>Business Finance</h3>
+            <p>
+                Financial support for eligible businesses
+                and business-related needs.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">03</div>
+            <h3>Customer Support</h3>
+            <p>
+                Professional assistance and information
+                to help customers understand our services.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="services-button">
+        <a href="services.html" class="btn-primary">
+            View All Services
+        </a>
+    </div>
+
+</section>
+
+<!-- WHY CHOOSE US -->
+
+<section class="why-us">
+
+    <div class="section-heading">
+        <h2>Why Choose Nares Finance?</h2>
+        <p>Our commitment to professional customer service.</p>
+    </div>
+
+    <div class="why-container">
+
+        <div class="why-card">
+            <h3>Professionalism</h3>
+            <p>
+                We aim to maintain high standards
+                in our financial services.
+            </p>
+        </div>
+
+        <div class="why-card">
+            <h3>Customer Focus</h3>
+            <p>
+                We value our customers and their
+                individual financial needs.
+            </p>
+        </div>
+
+        <div class="why-card">
+            <h3>Transparency</h3>
+            <p>
+                We believe in clear communication
+                and responsible financial practices.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CALL TO ACTION -->
+
+<section class="call-to-action">
+
+    <h2>Looking for Financial Assistance?</h2>
+
+    <p>
+        Get in touch with Nares Finance to learn more
+        about our available financial services.
+    </p>
+
+    <a href="contact.html" class="btn-white">
+        Get In Touch
+    </a>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-about">
+            <h2>NARES FINANCE</h2>
+            <p>Your Financial Partner</p>
+
+            <p>
+                Committed to professional financial
+                services and customer satisfaction.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="loan-application.html">Loan Application</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Contact Information</h3>
+            <p>Email: Add company email</p>
+            <p>Phone: Add company phone</p>
+            <p>Location: Add company address</p>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        <p>
+            &copy; 2026 Nares Finance.
+            All Rights Reserved.
+        </p>
+    </div>
+
+</footer>
+
+</body>
+</html>
